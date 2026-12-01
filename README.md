@@ -67,4 +67,4 @@ The notebook generates the synthetic CSV files and local SQLite database. A full
 
 ## Scope
 
-All records are synthetic. The segmentation thresholds are illustrative, not measures of member value. The project demonstrates a reproducible analytics workflow rather than conclusions about real banking customers. Member segmentation is rule-based, not machine learning.
+All records are synthetic. The segmentation thresholds are illustrative, not measures of member value. The project demonstrates a reproducible analytics workflow rather than conclusions about real banking customers. 
