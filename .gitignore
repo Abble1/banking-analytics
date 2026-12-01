@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+members.csv
+raw_transactions.csv
+dashboard*.py
+dashboard*.html
+member_report.py
+member_report.html
